@@ -11,6 +11,12 @@ A TypeScript application that uses Google's Gemini AI to generate content based 
 - **Manual Score Calculation**: Calculates scores based on percentage of guidelines passed
 - **TypeScript**: Full type safety and modern development experience
 
+## Requirements
+
+- Node.js 16+
+- TypeScript 5+
+- Valid Gemini API key
+
 ## Setup
 
 1. **Install dependencies:**
@@ -86,9 +92,3 @@ The application uses a sophisticated evaluation system:
 3. **Detailed Feedback**: Provides specific feedback on which guidelines were met or missed
 4. **Smart Retry Logic**: If content doesn't meet the threshold, retries with enhanced prompts that focus on previously failed guidelines
 5. **Transparent Results**: Shows detailed breakdown of which guidelines passed/failed for each attempt
-
-## Requirements
-
-- Node.js 16+
-- TypeScript 5+
-- Valid Gemini API key
